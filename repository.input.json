@@ -1,0 +1,18 @@
+{
+  "repository": {
+    "id": "io.github.shotnine.tizen-apps",
+    "name": "shotnine's Tizen apps",
+    "maintainer": "shotnine",
+    "homepage": "https://github.com/shotnine/tizen-apps"
+  },
+  "providers": [
+    {
+      "id": "litefinu",
+      "category": "media",
+      "url": "shotnine/litefinu",
+      "displayName": "LiteFinU",
+      "prerelease": true,
+      "source_url": "https://github.com/shotnine/litefinu"
+    }
+  ]
+}
